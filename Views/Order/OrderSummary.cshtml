@@ -1,0 +1,80 @@
+﻿@model Prevoyance__MachineTest.Models.Order
+
+@{
+    ViewBag.Title = "Order Summary - " + Model.OrderCode;
+}
+
+<h2 class="text-center my-4">Order Summary - @Model.OrderCode</h2>
+
+<div class="container">
+    <table class="table table-striped table-bordered">
+        <thead class="thead-dark">
+            <tr>
+                <th>Sr. No.</th>
+                <th>Order Code</th>
+                <th>Product Name</th>
+                <th>Quantity</th>
+                <th>Price</th>
+                <th>Total Price</th>
+                <th>Discount</th>
+            </tr>
+        </thead>
+        <tbody>
+            @if (Model.OrderDetails != null && Model.OrderDetails.Any())
+            {
+                int index = 1;
+                foreach (var item in Model.OrderDetails)
+                {
+                    <tr>
+                        <td>@index</td> 
+                        <td>@Model.OrderCode</td> 
+                        <td>@item.Product.ProductName</td>
+                        <td>@item.Quantity</td>
+                        <td>@item.Product.Price</td>                     
+                        <td>@item.TotalPrice</td>
+                        <td>@Model.Discount</td>
+                        
+                    </tr>
+                    index++; 
+                }
+            }
+            else
+            {
+                <tr>
+                    <td colspan="6" class="text-center">No products in this order.</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <h4 class="text-right">Total Amount: @Model.NetAmount</h4>
+</div>
+
+<style>
+    body {
+        background-color: #f8f9fa; 
+        font-family: Arial, sans-serif; 
+    }
+
+    h2 {
+        font-weight: bold;
+        color: #343a40; 
+    }
+
+    h4 {
+        margin-top: 20px;
+        color: #007bff; 
+    }
+
+    table {
+        margin-top: 20px;
+    }
+
+    th {
+        text-align: center; 
+    }
+
+    td {
+        text-align: center; 
+    }
+</style>

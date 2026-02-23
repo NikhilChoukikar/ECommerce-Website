@@ -1,0 +1,151 @@
+﻿@model IEnumerable<Prevoyance__MachineTest.Models.ViewModels.ProductViewModel>
+
+@{
+    ViewBag.Title = "Index";
+}
+
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+    }
+
+    h2 {
+        color: #333;
+        margin-bottom: 20px;
+    }
+
+    form {
+        margin-bottom: 40px;
+        padding: 20px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        background-color: #f9f9f9;
+    }
+
+        form div {
+            margin-bottom: 15px;
+        }
+
+    label {
+        display: inline-block;
+        width: 120px;
+        font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="file"] {
+        width: 300px;
+        padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 3px;
+    }
+
+    input[type="submit"] {
+        padding: 10px 15px;
+        background-color: #4CAF50;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+        input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    table, th, td {
+        border: 1px solid #ddd;
+    }
+
+    th, td {
+        padding: 12px;
+        text-align: left;
+    }
+
+    th {
+        background-color: #f2f2f2;
+    }
+
+    tbody tr:nth-child(even) {
+        background-color: #f9f9f9;
+    }
+
+    a {
+        color: #007bff;
+        text-decoration: none;
+    }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+    .action-links {
+        display: flex;
+        gap: 10px;
+    }
+</style>
+
+<h2>Product</h2>
+
+@using (Html.BeginForm("Create", "Product", FormMethod.Post, new { enctype = "multipart/form-data", id = "createProductForm" }))
+{
+    <div>
+        <label>Product Code:</label>
+        @Html.TextBoxFor(m => m.FirstOrDefault().ProductCode)
+        @Html.ValidationMessageFor(m => m.FirstOrDefault().ProductCode)
+    </div>
+    <div>
+        <label>Product Name:</label>
+        @Html.TextBoxFor(m => m.FirstOrDefault().ProductName)
+        @Html.ValidationMessageFor(m => m.FirstOrDefault().ProductName)
+    </div>
+    <div>
+        <label>Image:</label>
+        @Html.TextBoxFor(m => m.FirstOrDefault().ImageFile, new { type = "file" })
+        @Html.ValidationMessageFor(m => m.FirstOrDefault().ImageFile)
+    </div>
+    <div>
+        <label>Price:</label>
+        @Html.TextBoxFor(m => m.FirstOrDefault().Price)
+        @Html.ValidationMessageFor(m => m.FirstOrDefault().Price)
+    </div>
+    <div>
+        <input type="submit" value=" Create Product" />
+    </div>
+}
+
+<h2>Product List</h2>
+<table>
+    <thead>
+        <tr>
+            <th>Sr.No.</th>
+            <th>Product Code</th>
+            <th>Product Name</th>
+            <th>Price</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @for (int i = 0; i < Model.Count(); i++)
+        {
+            var product = Model.ElementAt(i);
+            <tr>
+                <td>@(i + 1)</td>
+                <td>@Html.DisplayFor(m => product.ProductCode)</td>
+                <td>@Html.DisplayFor(m => product.ProductName)</td>
+                <td>@Html.DisplayFor(m => product.Price)</td>
+                <td class="action-links">
+                    @Html.ActionLink("Delete", "Delete", new { id = product.ProductId }) |
+                    @Html.ActionLink("Update", "Edit", new { id = product.ProductId })
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

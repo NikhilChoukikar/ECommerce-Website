@@ -1,0 +1,152 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title - My E-Commerce Application</title>
+    @Styles.Render("~/Content/css")
+    @Scripts.Render("~/bundles/modernizr")
+
+    <style>
+       body {
+            font-family: Arial, sans-serif;
+            background-color: #f7f3ef;
+            color: #4b3e34; }
+
+
+        .navbar {
+            margin-bottom: 20px;
+            background-color: #6b4f4f; 
+        }
+
+        .navbar-brand {
+            font-size: 1.6rem;
+            color: #f7f3ef;
+            font-weight: bold;
+        }
+
+        .navbar-nav .nav-link {
+            color: #f7f3ef;
+            padding: 15px 20px;
+            font-size: 1.1rem;
+        }
+
+            .navbar-nav .nav-link:hover {
+                background-color: #533a3a; 
+                color: #f7f3ef;
+            }
+
+
+        .body-content {
+            padding: 30px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+            margin-top: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px 0;
+            background-color: #3e2b2b; 
+            color: #f7f3ef;
+            margin-top: 30px;
+        }
+
+        
+        .product-card {
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            background-color: #fff;
+            transition: transform 0.3s;
+            margin-bottom: 20px;
+        }
+
+            .product-card:hover {
+                transform: scale(1.03);
+                border-color: #6b4f4f;
+            }
+
+            .product-card img {
+                width: 100%;
+                height: auto;
+                object-fit: cover;
+            }
+
+        .product-details {
+            padding: 15px;
+        }
+
+        .product-title {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #4b3e34;
+        }
+
+        .product-price {
+            font-size: 1.1rem;
+            color: #b36a5e; 
+            font-weight: bold;
+            margin-top: 5px;
+        }
+
+        .product-button {
+            display: inline-block;
+            padding: 10px 15px;
+            margin-top: 10px;
+            background-color: #6b4f4f;
+            color: #f7f3ef;
+            text-align: center;
+            border-radius: 5px;
+            text-decoration: none;
+            transition: background-color 0.3s;
+        }
+
+            .product-button:hover {
+                background-color: #533a3a;     }
+
+        
+        .navbar-nav {
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+        }
+
+            .navbar-nav .nav-link {
+                width: 100%;
+            }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">My E-Commerce</a>
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" title="Toggle navigation" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse d-sm-inline-flex justify-content-between">
+                <ul class="navbar-nav flex-grow-1">
+                    <li>@Html.ActionLink("Product", "Index", "Product", new { area = "" }, new { @class = "nav-link" })</li>
+                    <li>@Html.ActionLink("Product List", "Index", "ProductList", new { area = "" }, new { @class = "nav-link" })</li>
+                    <li>@Html.ActionLink("Cart", "YourCart", "Cart", new { area = "" }, new { @class = "nav-link" })</li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container body-content">
+        @RenderBody()
+        <hr />
+        <footer>
+            <p>&copy; @DateTime.Now.Year - My E-Commerce Application</p>
+        </footer>
+    </div>
+
+    @Scripts.Render("~/bundles/jquery")
+    @Scripts.Render("~/bundles/bootstrap")
+    @RenderSection("scripts", required: false)
+</body>
+</html>

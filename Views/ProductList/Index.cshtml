@@ -1,0 +1,99 @@
+﻿@model Tuple<IEnumerable<Prevoyance__MachineTest.Models.Product>, IEnumerable<Prevoyance__MachineTest.Models.ViewModels.CartItemViewModel>>
+
+@{
+    ViewBag.Title = "Product List";
+
+    decimal totalAmount = Model.Item2.Sum(cartItem => cartItem.Price * cartItem.Quantity);
+    decimal discount = 2000; // Fixed discount value
+    decimal finalAmount = totalAmount - discount;
+}
+
+<h2>Product List</h2>
+
+<div class="row">
+    @foreach (var product in Model.Item1)
+    {
+        <div class="col-md-3 mb-4">
+            <div class="card text-center">
+                <img src="@Url.Content(product.Image ?? "/Images/1234.jpg")" alt="@product.ProductName" class="card-img-top" style="height: 200px; object-fit: cover;" />
+                <div class="card-body">
+                    <h5 class="card-title">@product.ProductName</h5>
+                    <p class="card-text">@product.Price</p>
+
+                    <form method="post" action="@Url.Action("AddToCart", "ProductList")">
+                        <input type="hidden" name="productId" value="@product.ProductId" />
+                        <label for="quantity">Quantity:</label>
+                        <input type="number" name="quantity" min="1" value="1" class="form-control mb-2" />
+                        <button type="submit" class="btn btn-primary">Add to Cart</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+<div>
+</div>
+@*<h2>Your Cart</h2>*@
+<table class="table">
+    <thead>
+        <tr>
+            <th>Sr.No.</th>
+            <th>Product Code</th>
+            <th>Product Name</th>
+            <th>Price</th>
+            <th>Quantity</th>
+            <th>Total Price</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model.Item2 != null && Model.Item2.Any())
+        {
+            int index = 1;
+            foreach (var cartItem in Model.Item2)
+            {
+                <tr>
+                    <td>@index</td>
+                    <td>@cartItem.ProductCode</td>
+                    <td>@cartItem.ProductName</td>
+                    <td>@cartItem.Price.ToString("C")</td>
+                    <td>@cartItem.Quantity</td>
+                    <td>@(cartItem.Price * cartItem.Quantity)</td>
+                    <td>
+                        <a href="@Url.Action("Delete", "ProductList", new { id = cartItem.CartId })" class="btn btn-danger">Delete</a>
+                    </td>
+                </tr>
+                index++;
+            }
+        }
+        else
+        {
+            <tr>
+                <td colspan="6" class="text-center">Your cart is empty.</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@*@if (Model.Item2 != null && Model.Item2.Any())
+{
+    <div class="row mt-4">
+        <div class="col-md-12 text-right">
+            <h4 class="d-inline">Total Amount: @totalAmount.ToString("C")</h4>
+            <span class="mx-3">|</span>
+            <h4 class="d-inline">Discount: @discount.ToString("C")</h4>
+            <span class="mx-3">|</span>
+            <h4 class="d-inline">Final Amount: @finalAmount.ToString("C")</h4>
+        </div>
+    </div>*@
+
+    <div class="row mt-2">
+        <div class="col-md-12 text-right">
+            <form method="post" action="@Url.Action("YourCart", "Cart")">
+                <button type="submit" class="btn btn-success btn-lg">Next</button>
+            </form>
+        </div>
+    </div>
+
+
+

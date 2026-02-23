@@ -1,0 +1,66 @@
+﻿@model Prevoyance__MachineTest.Models.ViewModels.YourCartViewModel
+
+@{
+    ViewBag.Title = "YourCart";
+}
+
+<h2>YourCart</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Sr.No.</th>
+            <th>Product Name</th>
+            <th>Price</th>
+            <th>Quantity</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model.CartItems != null && Model.CartItems.Any())
+        {
+            int index = 1;
+            foreach (var cartItem in Model.CartItems)
+            {
+                <tr>
+                    <td>@index</td>
+                    <td>@cartItem.ProductName</td>
+                    <td>@cartItem.Price.ToString("C")</td>
+                    <td>@cartItem.Quantity</td>
+                    <td>
+                        <a href="@Url.Action("Delete","Cart", new { id = cartItem.CartId })" class="btn btn-danger">Delete</a>
+                    </td>
+                </tr>
+                index++;
+            }
+        }
+        else
+        {
+            <tr>
+                <td colspan="6" class="text-center">Your cart is empty.</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@if (Model.CartItems != null && Model.CartItems.Any())
+{
+    <div class="row mt-4">
+        <div class="col-md-12 text-right">
+            <h4 class="d-inline">Total Amount: ₹@Model.TotalAmount.ToString("N2")</h4>
+            <span class="mx-3">|</span>
+            <h4 class="d-inline">Discount: ₹@Model.Discount.ToString("N2")</h4>
+            <span class="mx-3">|</span>
+            <h4 class="d-inline">Final Amount: ₹@Model.FinalAmount.ToString("N2")</h4>
+        </div>
+    </div>
+
+    <div class="row mt-2">
+        <div class="col-md-12 text-right">
+            <form method="post" action="@Url.Action("BuyNow", "Cart")">
+                <button type="submit" class="btn btn-success btn-lg">Buy Now</button>
+            </form>
+        </div>
+    </div>
+}
+

@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Nikhil\\source\\repos\\Prevoyance_ MachineTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{30643DBE-BFCB-4717-8C18-C00A4207CDCC}|Prevoyance_ MachineTest.csproj|c:\\users\\nikhil\\source\\repos\\prevoyance_ machinetest\\views\\productlist\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{30643DBE-BFCB-4717-8C18-C00A4207CDCC}|Prevoyance_ MachineTest.csproj|solutionrelative:views\\productlist\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30643DBE-BFCB-4717-8C18-C00A4207CDCC}|Prevoyance_ MachineTest.csproj|C:\\Users\\Nikhil\\source\\repos\\Prevoyance_ MachineTest\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{30643DBE-BFCB-4717-8C18-C00A4207CDCC}|Prevoyance_ MachineTest.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30643DBE-BFCB-4717-8C18-C00A4207CDCC}|Prevoyance_ MachineTest.csproj|C:\\Users\\Nikhil\\source\\repos\\Prevoyance_ MachineTest\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30643DBE-BFCB-4717-8C18-C00A4207CDCC}|Prevoyance_ MachineTest.csproj|solutionrelative:global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30643DBE-BFCB-4717-8C18-C00A4207CDCC}|Prevoyance_ MachineTest.csproj|C:\\Users\\Nikhil\\source\\repos\\Prevoyance_ MachineTest\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30643DBE-BFCB-4717-8C18-C00A4207CDCC}|Prevoyance_ MachineTest.csproj|solutionrelative:controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30643DBE-BFCB-4717-8C18-C00A4207CDCC}|Prevoyance_ MachineTest.csproj|C:\\Users\\Nikhil\\source\\repos\\Prevoyance_ MachineTest\\views\\order\\ordersummary.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{30643DBE-BFCB-4717-8C18-C00A4207CDCC}|Prevoyance_ MachineTest.csproj|solutionrelative:views\\order\\ordersummary.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30643DBE-BFCB-4717-8C18-C00A4207CDCC}|Prevoyance_ MachineTest.csproj|C:\\Users\\Nikhil\\source\\repos\\Prevoyance_ MachineTest\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30643DBE-BFCB-4717-8C18-C00A4207CDCC}|Prevoyance_ MachineTest.csproj|solutionrelative:models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nikhil\\source\\repos\\Prevoyance_ MachineTest\\Views\\ProductList\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\ProductList\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Nikhil\\source\\repos\\Prevoyance_ MachineTest\\Views\\ProductList\\Index.cshtml",
+              "RelativeToolTip": "Views\\ProductList\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-04T08:20:10.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "C:\\Users\\Nikhil\\source\\repos\\Prevoyance_ MachineTest\\Global.asax.cs",
+              "RelativeDocumentMoniker": "Global.asax.cs",
+              "ToolTip": "C:\\Users\\Nikhil\\source\\repos\\Prevoyance_ MachineTest\\Global.asax.cs",
+              "RelativeToolTip": "Global.asax.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T08:18:49.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\Nikhil\\source\\repos\\Prevoyance_ MachineTest\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\Nikhil\\source\\repos\\Prevoyance_ MachineTest\\Controllers\\CartController.cs",
+              "RelativeToolTip": "Controllers\\CartController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T08:06:16.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderDetail.cs",
+              "DocumentMoniker": "C:\\Users\\Nikhil\\source\\repos\\Prevoyance_ MachineTest\\Models\\OrderDetail.cs",
+              "RelativeDocumentMoniker": "Models\\OrderDetail.cs",
+              "ToolTip": "C:\\Users\\Nikhil\\source\\repos\\Prevoyance_ MachineTest\\Models\\OrderDetail.cs",
+              "RelativeToolTip": "Models\\OrderDetail.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAA4AAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T08:04:18.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderSummary.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nikhil\\source\\repos\\Prevoyance_ MachineTest\\Views\\Order\\OrderSummary.cshtml",
+              "RelativeDocumentMoniker": "Views\\Order\\OrderSummary.cshtml",
+              "ToolTip": "C:\\Users\\Nikhil\\source\\repos\\Prevoyance_ MachineTest\\Views\\Order\\OrderSummary.cshtml",
+              "RelativeToolTip": "Views\\Order\\OrderSummary.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-25T22:14:02.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nikhil\\source\\repos\\Prevoyance_ MachineTest\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Nikhil\\source\\repos\\Prevoyance_ MachineTest\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAIsAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-25T21:47:10.914Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
